@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Info | Media</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            margin-bottom: 50px;
+            border: 4px solid var(--mc-border-color);
+            background-color: #000000;
+            box-shadow: 5px 5px 0px rgba(0,0,0,0.3);
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        .media-placeholder {
+            height: 160px;
+            background-color: var(--mc-panel-bg);
+            border: 3px solid var(--mc-border-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+            text-align: center;
+            padding: 15px;
+            box-shadow: 5px 5px 0px rgba(0,0,0,0.3);
+            cursor: pointer;
+            transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.2s;
+        }
+        .media-placeholder:hover {
+            transform: translate(-3px, -3px);
+            border-color: var(--mc-green);
+            color: #ffffff;
+            box-shadow: 8px 8px 0px rgba(74, 160, 44, 0.15);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-area" style="text-shadow: 2px 2px 0px #000000; font-family: 'Minecraftia', monospace;">MINECRAFT <span style="color: #4aa02c;">INFO</span></div>
+        <nav>
+            <a href="index.html" style="text-shadow: 2px 2px 0px #000000;">Overzicht</a>
+            <a href="info.html" style="text-shadow: 2px 2px 0px #000000;">Spelmodi</a>
+            <a href="media.html" class="active" style="text-shadow: 2px 2px 0px #000000;">Media Gallery</a>
+            <a href="devs.html" style="text-shadow: 2px 2px 0px #000000;">Ontwikkelaars</a>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        <h1 style="text-shadow: 3px 3px 0px #000000;">Trailers & Screenshots</h1>
+        <p class="section-desc" style="text-shadow: 2px 2px 0px #000000;">Bekijk de officiële cinematic game trailers en gameplay sfeerbeelden.</p>
+
+        <div class="video-wrapper">
+            <iframe src="https://youtube.com" title="Minecraft Official Trailer" allowfullscreen></iframe>
+        </div>
+
+        <h2 style="margin-bottom: 20px; text-shadow: 3px 3px 0px #000000;">Screenshots Gallery</h2>
+        <div class="responsive-grid">
+            <div class="media-placeholder" style="text-shadow: 2px 2px 0px #000000;">[ Redstone Machine ]</div>
+            <div class="media-placeholder" style="text-shadow: 2px 2px 0px #000000;">[ Prachtig Kasteel ]</div>
+            <div class="media-placeholder" style="text-shadow: 2px 2px 0px #000000;">[ Gevaarlijke Mijn ]</div>
+            <div class="media-placeholder" style="text-shadow: 2px 2px 0px #000000;">[ De Nether Wereld ]</div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

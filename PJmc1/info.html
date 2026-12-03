@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Info | Spelmodi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-area" style="text-shadow: 2px 2px 0px #000000; font-family: 'Minecraftia', monospace;">MINECRAFT <span style="color: #4aa02c;">INFO</span></div>
+        <nav>
+            <a href="index.html" style="text-shadow: 2px 2px 0px #000000;">Overzicht</a>
+            <a href="info.html" class="active" style="text-shadow: 2px 2px 0px #000000;">Spelmodi</a>
+            <a href="media.html" style="text-shadow: 2px 2px 0px #000000;">Media Gallery</a>
+            <a href="devs.html" style="text-shadow: 2px 2px 0px #000000;">Ontwikkelaars</a>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        <h1 style="text-shadow: 3px 3px 0px #000000;">Kies Je Speelstijl</h1>
+        <p class="section-desc" style="text-shadow: 2px 2px 0px #000000;">Klik op een van de onderstaande speelstijlen om te zien hoe de gameplay van Minecraft fundamenteel in elkaar steekt.</p>
+
+        <div class="responsive-grid">
+            <div class="content-card" data-stat="Survival Mode: Bevat gezondheids- en honger-meters. Spelers moeten grondstoffen delven, gereedschap craften en monsters zoals Creepers bestrijden.">
+                <div class="card-tag" style="text-shadow: 1px 1px 0px #000000;">Overleven</div>
+                <h3 style="text-shadow: 2px 2px 0px #000000;">Survival Modus</h3>
+                <p style="text-shadow: 1px 1px 0px #000000;">Verzamel grondstoffen overdag en overleef de gevaren die tevoorschijn komen zodra de zon ondergaat.</p>
+            </div>
+
+            <div class="content-card" data-stat="Creative Mode: Oneindige grondstoffen, de optie om vrij te vliegen, en absolute onsterfelijkheid om zonder limieten te bouwen.">
+                <div class="card-tag" style="text-shadow: 1px 1px 0px #000000;">Creativiteit</div>
+                <h3 style="text-shadow: 2px 2px 0px #000000;">Creative Modus</h3>
+                <p style="text-shadow: 1px 1px 0px #000000;">Krijg toegang tot alle blokken in de game om de meest gigantische bouwwerken en mechanismen te creëren.</p>
+            </div>
+
+            <div class="content-card" data-stat="Exploration: Reis door drie unieke dimensies: de vertrouwde Overworld, de vurige Nether onderwereld, en de mysterieuze End dimensie.">
+                <div class="card-tag" style="text-shadow: 1px 1px 0px #000000;">Verkennen</div>
+                <h3 style="text-shadow: 2px 2px 0px #000000;">Oneindige Werelden</h3>
+                <p style="text-shadow: 1px 1px 0px #000000;">Verken bergen, diepe grotten, oceanen en mysterieuze dimensies gevuld met verborgen schatten.</p>
+            </div>
+        </div>
+
+        <div class="terminal-display" style="margin-top: 50px;">
+            <p style="margin: 0 0 15px 0; color: var(--text-secondary); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; text-shadow: 1px 1px 0px #000000;">📊 Geselecteerde Modus Details:</p>
+            <div id="statOutput" style="font-size: 0.95rem; line-height: 1.6; text-shadow: 2px 2px 0px #000000;">Klik op een bovenstaande kaart...</div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

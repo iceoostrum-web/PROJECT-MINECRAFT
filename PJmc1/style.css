@@ -1,0 +1,276 @@
+/* ==========================================================================
+   1. PIXEL FONT IMPORT & HARDWARE VARIABLES
+   ========================================================================== */
+@import url('https://cdnfonts.com');
+
+:root {
+    --mc-dark-bg: #111315;
+    --mc-panel-bg: #1c1f22;
+    --mc-panel-inset: #151719;
+    --mc-green: #4aa02c;
+    --mc-green-glow: #5cb837;
+    --mc-border-color: #2e3438;
+    --text-primary: #ffffff;
+    --text-secondary: #9aa2ac;
+    --font-minecraft: 'Minecraftia', 'Courier New', Courier, monospace;
+    --bezier-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    image-rendering: pixelated;
+    text-rendering: optimizeSpeed;
+    -webkit-font-smoothing: none;
+    -moz-osx-font-smoothing: none;
+}
+
+body {
+    background-color: var(--mc-dark-bg);
+    color: var(--text-primary);
+    font-family: var(--font-minecraft);
+    letter-spacing: 0.5px;
+    overflow-x: hidden;
+}
+
+/* ==========================================================================
+   2. BLOCKY NAVIGATION BAR
+   ========================================================================== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    height: 75px;
+    background-color: rgba(28, 31, 34, 0.95);
+    border-bottom: 4px solid var(--mc-border-color);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+}
+
+.logo-area {
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+}
+
+nav a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 0.8rem;
+    padding: 10px 18px;
+    border: 2px solid transparent;
+    transition: all 0.2s ease;
+}
+
+nav a:hover, nav a.active {
+    color: #ffffff;
+    background-color: var(--mc-panel-inset);
+    border-color: var(--mc-green);
+    box-shadow: inset 0 0 8px rgba(74, 160, 44, 0.2);
+}
+
+/* ==========================================================================
+   3. HERO BANNER HOMEPAGE
+   ========================================================================== */
+.hero-banner {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; 
+    align-items: flex-start;
+    padding: 0 0 100px 8%;
+    background: linear-gradient(to top, var(--mc-dark-bg) 12%, rgba(17, 19, 21, 0.4) 60%),
+                radial-gradient(circle at 85% 30%, rgba(74, 160, 44, 0.15), transparent 45%);
+}
+
+.hero-content {
+    max-width: 700px;
+    animation: blockSlideUp 0.6s var(--bezier-bounce) forwards;
+}
+
+.hero-content h1 {
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+.hero-content p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.action-btn {
+    font-family: var(--font-minecraft);
+    background-color: var(--mc-green);
+    color: #ffffff;
+    font-size: 0.85rem;
+    padding: 16px 38px;
+    border: none;
+    cursor: pointer;
+    border-bottom: 5px solid #2e661c;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+    transition: all 0.1s ease;
+    will-change: transform;
+}
+
+.action-btn:hover {
+    background-color: var(--mc-green-glow);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(74, 160, 44, 0.3);
+}
+
+.action-btn:active {
+    transform: translateY(3px);
+    border-bottom-width: 1px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+/* ==========================================================================
+   4. LAYOUT BLOCKS & INNER CONTAINERS
+   ========================================================================== */
+.content-wrapper {
+    max-width: 1100px;
+    margin: 135px auto 60px auto;
+    padding: 0 24px;
+}
+
+.content-wrapper h1 {
+    font-weight: normal;
+    font-size: 2.4rem;
+    margin-bottom: 8px;
+}
+
+.section-desc {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: 45px;
+    line-height: 1.6;
+}
+
+.responsive-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.content-card {
+    background-color: var(--mc-panel-bg);
+    border: 3px solid var(--mc-border-color);
+    padding: 30px;
+    cursor: pointer;
+    position: relative;
+    box-shadow: 5px 5px 0px rgba(0,0,0,0.3);
+    transition: transform 0.25s var(--bezier-bounce), border-color 0.2s ease, background-color 0.2s ease;
+    will-change: transform;
+}
+
+.content-card:hover {
+    transform: translate(-4px, -4px) scale(1.02);
+    border-color: var(--mc-green);
+    background-color: #22262a;
+    box-shadow: 9px 9px 0px rgba(74, 160, 44, 0.15);
+}
+
+.card-tag {
+    display: inline-block;
+    background-color: var(--mc-panel-inset);
+    color: var(--mc-green-glow);
+    border: 1px solid var(--mc-border-color);
+    padding: 4px 12px;
+    font-size: 0.65rem;
+    margin-bottom: 18px;
+}
+
+.content-card h3 {
+    font-size: 1.15rem;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.content-card p {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+.terminal-display {
+    background-color: var(--mc-panel-inset);
+    border: 3px dashed var(--mc-border-color);
+    padding: 30px;
+    position: relative;
+    box-shadow: inset 0 0 15px rgba(0,0,0,0.6);
+}
+
+.terminal-display::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-color: var(--mc-green);
+}
+
+/* ==========================================================================
+   5. FIXED POSITION POPUP COMPONENT (THE NOTIFICATION MODAL)
+   ========================================================================== */
+.notification-toast {
+    display: none; /* Completely hidden until button is activated */
+    position: fixed;
+    bottom: 30px;
+    right: 30px;    /* Clean spacing container layout alignment */
+    background-color: var(--mc-panel-bg);
+    border: 3px solid var(--mc-border-color);
+    border-left: 6px solid var(--mc-green); /* Highlighted custom edge marker token */
+    padding: 20px 25px;
+    box-shadow: 6px 6px 0px rgba(0,0,0,0.5);
+    z-index: 2000;
+    max-width: 380px;
+}
+
+/* Add support for class injection updates via the Javascript action controller */
+.notification-toast.active {
+    display: block !important;
+}
+
+.notification-toast h4 {
+    color: var(--mc-green-glow);
+    font-weight: normal;
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+}
+
+.notification-toast p {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    line-height: 1.4;
+}
+
+@keyframes blockSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-banner {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
